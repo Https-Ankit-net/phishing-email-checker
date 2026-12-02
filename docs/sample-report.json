@@ -1,0 +1,73 @@
+{
+  "file": "01-credential-harvest-lookalike.eml",
+  "from": "alerts@examp1e-bank.in",
+  "subject": "Unusual activity: verify your account within 24 hours",
+  "score": 100,
+  "verdict": "Phishing",
+  "findings": [
+    {
+      "rule": "lookalike-from",
+      "area": "headers",
+      "weight": 35,
+      "title": "From domain imitates examplebank.in",
+      "reason": "Same name with digits or hyphens swapped in.",
+      "evidence": "From: alerts@examp1e-bank.in"
+    },
+    {
+      "rule": "link-text-mismatch",
+      "area": "links",
+      "weight": 30,
+      "title": "Link text and real destination differ",
+      "reason": "The link reads www.examplebank.in but opens examp1e-bank.in.verify-session.xyz. Hover before you click.",
+      "evidence": "text 'https://www.examplebank.in/login' -> http://examp1e-bank.in.verify-session.xyz/login"
+    },
+    {
+      "rule": "display-name-spoof",
+      "area": "headers",
+      "weight": 25,
+      "title": "Display name doesn't match the address",
+      "reason": "The name mentions examplebank.in but the address is at examp1e-bank.in. Most mail apps show only the name, so this fools people.",
+      "evidence": "From: ExampleBank Security <alerts@examp1e-bank.in>"
+    },
+    {
+      "rule": "pressure-words",
+      "area": "wording",
+      "weight": 24,
+      "title": "Urgency, threat or credential words (English)",
+      "reason": "Phishing rushes you ('within 24 hours', 'account suspended') so you act before you think, and asks for things no real organisation asks by email (OTP, password, KYC).",
+      "evidence": "'verify your account', 'account will be suspended', 'unusual activity', 'within 24 hours'"
+    },
+    {
+      "rule": "http-login",
+      "area": "links",
+      "weight": 15,
+      "title": "Login or verification page without HTTPS",
+      "reason": "Anything you type on an http:// page travels unencrypted. Real login pages use https.",
+      "evidence": "http://examp1e-bank.in.verify-session.xyz/login"
+    },
+    {
+      "rule": "risky-tld",
+      "area": "links",
+      "weight": 10,
+      "title": "Risky top-level domain (.xyz)",
+      "reason": "Some cheap or free domain endings are used far more often for phishing.",
+      "evidence": "http://examp1e-bank.in.verify-session.xyz/login"
+    },
+    {
+      "rule": "dkim-none",
+      "area": "headers",
+      "weight": 5,
+      "title": "DKIM none",
+      "reason": "DKIM checks a digital signature showing the message wasn't changed and came from the domain. Here it is 'none'.",
+      "evidence": "Authentication-Results: dkim=none"
+    },
+    {
+      "rule": "dmarc-none",
+      "area": "headers",
+      "weight": 5,
+      "title": "DMARC none",
+      "reason": "DMARC ties SPF/DKIM to the From address you see, and says what to do when they fail. Here it is 'none'.",
+      "evidence": "Authentication-Results: dmarc=none"
+    }
+  ]
+}

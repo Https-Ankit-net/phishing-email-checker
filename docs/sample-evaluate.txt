@@ -1,0 +1,16 @@
+  01-credential-harvest-lookalike.eml    phishing    -> Phishing    100
+  02-fake-invoice-double-extension.eml   phishing    -> Phishing     83
+  03-ceo-fraud-reply-to.eml              phishing    -> Phishing     77
+  04-kyc-otp-hinglish.eml                phishing    -> Phishing    100
+  05-link-text-mismatch.eml              phishing    -> Phishing    100
+  06-macro-attachment.eml                phishing    -> Phishing     81
+  07-newsletter.eml                      legitimate  -> Safe          0
+  08-order-confirmation.eml              legitimate  -> Safe          0
+  09-internal-note.eml                   legitimate  -> Safe          0
+  10-password-reset-legit.eml            legitimate  -> Safe         18
+
+                 predicted phishing   predicted safe
+actual phishing           6 (TP)             0 (FN)
+actual safe               0 (FP)             4 (TN)
+
+accuracy 10/10

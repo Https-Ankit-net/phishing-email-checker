@@ -1,0 +1,29 @@
+01-credential-harvest-lookalike.eml
+  From:    ExampleBank Security <alerts@examp1e-bank.in>
+  Subject: Unusual activity: verify your account within 24 hours
+  Score:   100/100  ->  PHISHING
+
+  +35  [headers] From domain imitates examplebank.in
+        why: Same name with digits or hyphens swapped in.
+        evidence: From: alerts@examp1e-bank.in
+  +30  [links] Link text and real destination differ
+        why: The link reads www.examplebank.in but opens examp1e-bank.in.verify-session.xyz. Hover before you click.
+        evidence: text 'https://www.examplebank.in/login' -> http://examp1e-bank.in.verify-session.xyz/login
+  +25  [headers] Display name doesn't match the address
+        why: The name mentions examplebank.in but the address is at examp1e-bank.in. Most mail apps show only the name, so this fools people.
+        evidence: From: ExampleBank Security <alerts@examp1e-bank.in>
+  +24  [wording] Urgency, threat or credential words (English)
+        why: Phishing rushes you ('within 24 hours', 'account suspended') so you act before you think, and asks for things no real organisation asks by email (OTP, password, KYC).
+        evidence: 'verify your account', 'account will be suspended', 'unusual activity', 'within 24 hours'
+  +15  [links] Login or verification page without HTTPS
+        why: Anything you type on an http:// page travels unencrypted. Real login pages use https.
+        evidence: http://examp1e-bank.in.verify-session.xyz/login
+  +10  [links] Risky top-level domain (.xyz)
+        why: Some cheap or free domain endings are used far more often for phishing.
+        evidence: http://examp1e-bank.in.verify-session.xyz/login
+  +5   [headers] DKIM none
+        why: DKIM checks a digital signature showing the message wasn't changed and came from the domain. Here it is 'none'.
+        evidence: Authentication-Results: dkim=none
+  +5   [headers] DMARC none
+        why: DMARC ties SPF/DKIM to the From address you see, and says what to do when they fail. Here it is 'none'.
+        evidence: Authentication-Results: dmarc=none

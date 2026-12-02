@@ -1,0 +1,11 @@
+FILE                                   SCORE  VERDICT    TOP FINDING
+01-credential-harvest-lookalike.eml      100  Phishing   From domain imitates examplebank.in
+02-fake-invoice-double-extension.eml      83  Phishing   Double extension
+03-ceo-fraud-reply-to.eml                 77  Phishing   DMARC fail
+04-kyc-otp-hinglish.eml                  100  Phishing   From domain imitates examplebank.in
+05-link-text-mismatch.eml                100  Phishing   Link text and real destination differ
+06-macro-attachment.eml                   81  Phishing   From domain imitates fabrikam-it.example
+07-newsletter.eml                          0  Safe       -
+08-order-confirmation.eml                  0  Safe       -
+09-internal-note.eml                       0  Safe       -
+10-password-reset-legit.eml               18  Safe       Urgency, threat or credential words (English)
