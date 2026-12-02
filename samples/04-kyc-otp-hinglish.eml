@@ -1,0 +1,16 @@
+Authentication-Results: mx.contoso-mail.example; spf=pass
+ smtp.mailfrom=examplebank-secure.in; dkim=none; dmarc=none
+From: "ExampleBank KYC Team" <kyc-update@examplebank-secure.in>
+To: customer@contoso-mail.example
+Subject: Aapka khata band ho jayega - KYC update karein turant
+Date: Wed, 02 Dec 2026 09:14:00 +0530
+Message-ID: <221852711@examplebank-secure.in>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+UHJpeWEgZ3JhaGFrLApBYXBrYSBraGF0YSBiYW5kIGhvIGpheWVnYSBhZ2FyIGFhcCB0dXJhbnQg
+S1lDIHVwZGF0ZSBuYWhpIGthcnRlLiDgpIbgpKrgpJXgpL4g4KSW4KS+4KSk4KS+IOCkrOCkguCk
+piDgpLngpYsg4KSc4KS+4KSP4KSX4KS+4KWkIExpbmsgcGFyIGNsaWNrIGthcmVpbiBhdXIgT1RQ
+IHNoYXJlIGthcmVpbjoKaHR0cHM6Ly9iaXQubHkvZWIta3ljLTIwMjYKRGhhbnlhdmFhZCwKRXhh
+bXBsZUJhbmsK

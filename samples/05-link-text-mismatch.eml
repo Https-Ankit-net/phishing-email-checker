@@ -1,0 +1,29 @@
+Authentication-Results: mx.contoso-mail.example; spf=fail
+ smtp.mailfrom=contoso-mail.example; dkim=fail header.d=contoso-mail.example;
+ dmarc=fail header.from=contoso-mail.example
+From: "Contoso Mail" <no-reply@contoso-mail.example>
+To: user@contoso-mail.example
+Subject: Your mailbox is full
+Date: Wed, 02 Dec 2026 09:14:00 +0530
+Message-ID: <81881891@contoso-mail.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0159563287728935075=="
+
+--===============0159563287728935075==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Your mailbox is 99% full. Confirm your account to keep receiving mail: https:=
+//contoso-mail.example/storage
+
+--===============0159563287728935075==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Your mailbox is 99% full. Confirm your account to keep receiving mail:</p>=
+<p><a href=3D"http://203.0.113.45/contoso/login.php">https://contoso-mail.exa=
+mple/storage</a></p>
+
+--===============0159563287728935075==--

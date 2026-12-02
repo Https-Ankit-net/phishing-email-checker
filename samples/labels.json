@@ -1,0 +1,12 @@
+{
+  "01-credential-harvest-lookalike.eml": "phishing",
+  "02-fake-invoice-double-extension.eml": "phishing",
+  "03-ceo-fraud-reply-to.eml": "phishing",
+  "04-kyc-otp-hinglish.eml": "phishing",
+  "05-link-text-mismatch.eml": "phishing",
+  "06-macro-attachment.eml": "phishing",
+  "07-newsletter.eml": "legitimate",
+  "08-order-confirmation.eml": "legitimate",
+  "09-internal-note.eml": "legitimate",
+  "10-password-reset-legit.eml": "legitimate"
+}

@@ -1,0 +1,30 @@
+Return-Path: <orders@contoso-mail.example>
+Authentication-Results: mx.contoso-mail.example; spf=pass
+ smtp.mailfrom=contoso-mail.example; dkim=pass header.d=contoso-mail.example;
+ dmarc=pass header.from=contoso-mail.example
+From: "Contoso Shop" <orders@contoso-mail.example>
+To: buyer@fabrikam-it.example
+Subject: Order 40021 confirmed
+Date: Wed, 02 Dec 2026 09:14:00 +0530
+Message-ID: <833350193@contoso-mail.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1248779879805060624=="
+
+--===============1248779879805060624==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Thanks for your order.
+Order 40021: 1 x desk lamp, Rs 1,499. Expected delivery: 6 December.
+Track it at https://contoso-mail.example/orders/40021
+Your receipt is attached.
+
+--===============1248779879805060624==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="receipt-40021.pdf"
+MIME-Version: 1.0
+
+ZGVtbyBwbGFjZWhvbGRlciwgbm90IGEgcmVhbCBmaWxlCg==
+
+--===============1248779879805060624==--

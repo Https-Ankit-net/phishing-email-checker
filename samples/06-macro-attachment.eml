@@ -1,0 +1,28 @@
+Authentication-Results: mx.fabrikam-it.example; spf=pass
+ smtp.mailfrom=fabrikam-hr.example; dkim=none; dmarc=none
+From: "Fabrikam HR" <hr@fabrikam-hr.example>
+To: staff@fabrikam-it.example
+Subject: Salary revision letter 2026
+Date: Wed, 02 Dec 2026 09:14:00 +0530
+Message-ID: <390677031@fabrikam-hr.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4478320244422923641=="
+
+--===============4478320244422923641==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear employee,
+Your salary revision letter is attached. Open it and click 'Enable content' t=
+o view your new salary. This is urgent: confirm by today.
+HR Team
+
+--===============4478320244422923641==
+Content-Type: application/vnd.ms-word.document.macroEnabled.12
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Salary_Revision_2026.docm"
+MIME-Version: 1.0
+
+ZGVtbyBwbGFjZWhvbGRlciwgbm90IGEgcmVhbCBmaWxlCg==
+
+--===============4478320244422923641==--

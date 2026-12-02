@@ -1,0 +1,33 @@
+Return-Path: <bounces@mail.northwind-traders.example>
+Authentication-Results: mx.contoso-mail.example; spf=pass
+ smtp.mailfrom=northwind-traders.example; dkim=pass
+ header.d=northwind-traders.example; dmarc=pass
+ header.from=northwind-traders.example
+From: "Northwind Traders" <news@northwind-traders.example>
+To: reader@contoso-mail.example
+Subject: December picks from Northwind Traders
+Date: Wed, 02 Dec 2026 09:14:00 +0530
+Message-ID: <588546579@northwind-traders.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3135830850493853233=="
+
+--===============3135830850493853233==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This month: winter teas, handmade mugs and our holiday opening hours.
+Shop: https://www.northwind-traders.example/december
+Unsubscribe: https://www.northwind-traders.example/unsubscribe
+
+--===============3135830850493853233==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<h1>December picks</h1><p>Winter teas, handmade mugs and our holiday opening =
+hours.</p><p><a href=3D"https://www.northwind-traders.example/december">See t=
+he December picks</a></p><p><a href=3D"https://www.northwind-traders.example/=
+unsubscribe">Unsubscribe</a></p>
+
+--===============3135830850493853233==--

@@ -1,0 +1,30 @@
+Authentication-Results: mx.contoso-mail.example; spf=pass
+ smtp.mailfrom=gmail.com; dkim=pass header.d=gmail.com; dmarc=pass
+ header.from=gmail.com
+From: "Accounts Team" <northwind.accounts.dept@gmail.com>
+To: payables@fabrikam-it.example
+Subject: FINAL NOTICE: invoice INV-2291 overdue
+Date: Wed, 02 Dec 2026 09:14:00 +0530
+Message-ID: <459108465@gmail.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7412573648235935329=="
+
+--===============7412573648235935329==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+Invoice attached. This is a final notice: please pay today to avoid legal act=
+ion.
+Regards,
+Accounts Team
+
+--===============7412573648235935329==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice_INV-2291.pdf.exe"
+MIME-Version: 1.0
+
+ZGVtbyBwbGFjZWhvbGRlciwgbm90IGEgcmVhbCBmaWxlCg==
+
+--===============7412573648235935329==--

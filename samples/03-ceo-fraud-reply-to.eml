@@ -1,0 +1,19 @@
+Authentication-Results: mx.northwind-traders.example; spf=softfail
+ smtp.mailfrom=northwind-traders.example; dkim=none; dmarc=fail
+ header.from=northwind-traders.example
+From: "Rahul Mehta (CEO)" <rahul.mehta@northwind-traders.example>
+To: finance@northwind-traders.example
+Subject: Urgent and confidential
+Date: Wed, 02 Dec 2026 09:14:00 +0530
+Message-ID: <6196603@northwind-traders.example>
+Reply-To: rahul.ceo.office@proton.me
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi,
+I'm in a board meeting and can't talk. I need an urgent wire transfer of Rs 4=
+,80,000 to a new supplier today. Also buy 10 gift cards for the client visit.=
+ Keep this between us and reply with the confirmation.
+Rahul
+Sent from my phone
