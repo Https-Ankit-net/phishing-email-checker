@@ -1,0 +1,20 @@
+# Free personal mail providers: fine for people, odd for "Bank Support" or "IT Helpdesk".
+gmail.com
+googlemail.com
+yahoo.com
+yahoo.co.in
+outlook.com
+hotmail.com
+live.com
+msn.com
+aol.com
+icloud.com
+me.com
+proton.me
+protonmail.com
+rediffmail.com
+zoho.com
+gmx.com
+mail.com
+yandex.com
+tutanota.com

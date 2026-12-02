@@ -1,0 +1,24 @@
+# Top-level domains seen far more often in phishing (cheap or free registration).
+# Based on the abuse rankings that Spamhaus and Interisle publish; not a verdict on their own.
+zip
+mov
+xyz
+top
+tk
+ml
+ga
+cf
+gq
+click
+link
+work
+support
+rest
+icu
+cam
+buzz
+monster
+quest
+sbs
+cfd
+lol

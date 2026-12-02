@@ -1,0 +1,19 @@
+# URL shorteners: they hide the real destination.
+bit.ly
+tinyurl.com
+t.co
+goo.gl
+ow.ly
+is.gd
+buff.ly
+rebrand.ly
+cutt.ly
+shorturl.at
+rb.gy
+tiny.cc
+t.ly
+s.id
+bl.ink
+short.io
+v.gd
+lnkd.in

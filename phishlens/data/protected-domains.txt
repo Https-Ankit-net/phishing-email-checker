@@ -1,0 +1,5 @@
+# Domains we protect from lookalikes (fictional organisations for the demo; add your own).
+examplebank.in
+contoso-mail.example
+northwind-traders.example
+fabrikam-it.example
