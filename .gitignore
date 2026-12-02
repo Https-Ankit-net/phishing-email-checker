@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+graphify-out/
+.hallmark/
+# reports you make from real mail stay local (docs/ holds the committed samples)
+*.report.html
+*.report.json
+report.html
+report.json
+inbox/
