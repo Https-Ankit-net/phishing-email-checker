@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}{{ verdict }} · PhishLens{% endblock %}
+{% block content %}
+<h1>{{ verdict }}</h1>
+<p class="lede">{{ name }}</p>
+<section class="panel result verdict-{{ verdict | lower }}">
+  <p class="score mono">{{ score }}/100</p>
+  <div class="bar" role="img" aria-label="Score {{ score }} out of 100"><span class="fill w{{ width }}"></span></div>
+  <dl class="meta">
+    <dt>From</dt><dd>{{ email.from_name }} &lt;{{ email.from_addr }}&gt;</dd>
+    <dt>Subject</dt><dd>{{ email.subject }}</dd>
+    <dt>Links</dt><dd class="mono">{{ email.links | length }}</dd>
+    <dt>Attachments</dt><dd>{% for a in email.attachments %}<span class="mono">{{ a.filename }}</span>{% if not loop.last %}, {% endif %}{% else %}none{% endfor %}</dd>
+  </dl>
+</section>
+<h2 class="section">What we found</h2>
+<div class="findings">
+{% for f in findings %}
+  <article class="finding">
+    <p class="finding-head"><span class="weight mono">+{{ f.weight }}</span> <strong>{{ f.title }}</strong> <span class="chip">{{ f.area }}</span></p>
+    <p>{{ f.reason }}</p>
+    <p class="evidence mono">{{ f.evidence }}</p>
+  </article>
+{% else %}
+  <p class="quiet">No warning signs found. Still check anything that asks for money or passwords.</p>
+{% endfor %}
+</div>
+<p class="note">Safe 0 to 24, Suspicious 25 to 59, Phishing 60 and above. <a href="{{ url_for('index') }}">Check another email</a></p>
+{% endblock %}

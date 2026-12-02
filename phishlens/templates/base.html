@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PhishLens checks an email for the signs of phishing, offline.">
+  <title>{% block title %}PhishLens{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="bar"><div class="wrap bar-row"><a class="brand" href="{{ url_for('index') }}">PhishLens</a>
+    <span class="aside">Offline. Nothing you upload is stored.</span></div></header>
+  <main class="wrap">{% block content %}{% endblock %}</main>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="intro">
+  <div>
+    <h1>Is this email phishing?</h1>
+    <p class="lede">Drop in a raw email. Every warning sign, explained.</p>
+    <p class="aside">In Gmail: ⋮ › Download message. In Outlook: File › Save as. The email never leaves this computer.</p>
+  </div>
+  <form method="post" action="{{ url_for('check') }}" enctype="multipart/form-data" class="panel form">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    {% if error %}<p class="alert" role="alert">{{ error }}</p>{% endif %}
+    <label for="file">Email file (.eml, up to 1 MB)</label>
+    <input id="file" name="file" type="file" accept=".eml,.txt,message/rfc822">
+    <label for="source">Or paste the raw source</label>
+    <textarea id="source" name="source" rows="9" spellcheck="false" placeholder="From: ...&#10;Subject: ...&#10;&#10;..."></textarea>
+    <button type="submit" class="btn btn-primary">Check email</button>
+  </form>
+</section>
+{% endblock %}
